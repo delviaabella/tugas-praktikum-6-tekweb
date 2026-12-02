@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Delvia Thianica Bella, an Information Systems student interested in web development and UI design.">
+  <title>Portfolio | Delvia Thianica Bella</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif']
+          },
+          colors: {
+            primary: '#c2410c',
+            secondary: '#f59e0b',
+            dark: '#2b160a',
+            accent: '#fbbf24',
+            soft: '#fffbeb'
+          }
+        }
+      }
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer base {
+      body {
+        @apply font-sans;
+      }
+    }
+    @layer components {
+      .nav-link {
+        @apply rounded-md font-medium transition duration-300 hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary;
+      }
+      .btn {
+        @apply inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 active:scale-95;
+      }
+      .badge {
+        @apply rounded-full bg-primary/10 px-4 py-2 font-medium text-primary transition duration-300 hover:bg-primary hover:text-white;
+      }
+      .social {
+        @apply transition duration-300 hover:text-accent;
+      }
+    }
+    @layer utilities {
+      .font-display {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+      }
+    }
+  </style>
+</head>
+<body class="bg-soft text-gray-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 shadow-md backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="font-display rounded-md text-lg tracking-wide text-primary transition duration-300 hover:text-primary/80 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 sm:text-xl">
+        Delvia Thianica Bella
+      </a>
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="#home" class="nav-link px-2 py-2">Home</a>
+        <a href="#about" class="nav-link px-2 py-2">About</a>
+        <a href="#projects" class="nav-link px-2 py-2">Projects</a>
+        <a href="#contact" class="nav-link px-2 py-2">Contact</a>
+      </div>
+      <button id="menu-button" type="button" class="rounded-lg p-2 text-dark transition duration-300 hover:bg-primary/10 focus:outline-none focus:ring-2 focus:ring-primary md:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-primary/10 bg-white px-4 py-3 md:hidden">
+      <div class="mx-auto flex max-w-7xl flex-col gap-1">
+        <a href="#home" class="nav-link mobile-menu-link px-3 py-2">Home</a>
+        <a href="#about" class="nav-link mobile-menu-link px-3 py-2">About</a>
+        <a href="#projects" class="nav-link mobile-menu-link px-3 py-2">Projects</a>
+        <a href="#contact" class="nav-link mobile-menu-link px-3 py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative isolate overflow-hidden bg-gradient-to-br from-dark via-primary to-secondary text-white">
+      <div class="pointer-events-none absolute inset-0 bg-dark/50" aria-hidden="true"></div>
+      <img src="https://i.pinimg.com/736x/72/fe/a3/72fea391af4481d03e1bf8500896ce96.jpg" alt="" class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20 mix-blend-soft-light" aria-hidden="true">
+      <div class="relative mx-auto flex max-w-7xl flex-col items-center justify-center gap-8 px-4 py-12 text-center sm:gap-10 sm:px-6 sm:py-16 md:min-h-[calc(100vh-4rem)] md:flex-row md:gap-16 md:py-20 md:text-left lg:px-8">
+        <div class="relative h-32 w-32 flex-shrink-0 overflow-hidden rounded-full bg-primary/70 ring-4 ring-accent/60 shadow-2xl shadow-primary/40 sm:h-40 sm:w-40 md:h-56 md:w-56 lg:h-64 lg:w-64">
+          <div class="absolute inset-0 flex items-center justify-center text-4xl font-bold text-white md:text-5xl" aria-hidden="true">DTB</div>
+          <img src="img/foto-profil.jpeg" alt="Profile photo of Delvia Thianica Bella" class="relative z-10 h-full w-full rounded-full object-cover" onerror="this.classList.add('hidden')">
+        </div>
+        <div class="max-w-3xl rounded-3xl bg-dark/20 p-5 backdrop-blur-sm sm:p-8 md:bg-transparent md:p-0">
+          <p class="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-accent">Hello, I'm</p>
+          <h1 class="font-display text-4xl font-bold leading-[1.05] tracking-tight drop-shadow-md sm:text-5xl lg:text-6xl">
+            Delvia Thianica <span class="inline-block bg-gradient-to-r from-accent via-secondary to-accent bg-clip-text text-transparent">Bella</span>
+          </h1>
+          <p class="mt-4 text-base text-white sm:text-xl">Front-End Developer | UI Designer</p>
+          <p class="mt-3 max-w-2xl text-sm leading-relaxed text-amber-50 sm:text-base">
+            I enjoy designing engaging interfaces and building web experiences that are easy to use.
+          </p>
+          <div class="mt-6 flex w-full max-w-xs flex-col justify-center gap-3 sm:mt-8 sm:w-auto sm:max-w-none sm:flex-row sm:gap-4 md:justify-start">
+            <a href="#projects" class="btn bg-accent text-dark shadow-lg shadow-accent/20 hover:-translate-y-1 hover:shadow-xl focus:ring-accent focus:ring-offset-dark">
+              View Projects
+            </a>
+            <a href="#contact" class="btn border border-white/80 text-white hover:-translate-y-1 hover:bg-white/10 hover:shadow-xl focus:ring-white focus:ring-offset-dark">
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="scroll-mt-20 bg-white py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 sm:gap-10 sm:px-6 md:grid-cols-2 lg:px-8">
+        <div>
+          <p class="mb-2 text-sm font-bold uppercase tracking-wider text-primary">Get to Know Me</p>
+          <h2 class="text-2xl font-bold text-dark sm:text-4xl">About Me</h2>
+          <div class="mt-6 space-y-4 text-justify leading-relaxed text-gray-600">
+            <p>I am an Information Systems student interested in web development and interface design. I enjoy turning ideas into functional, comfortable-to-use web pages.</p>
+            <p>I continue developing my skills in HTML, CSS, JavaScript, and various design tools. I also enjoy learning how to combine attractive visual displays with a great user experience.</p>
+            <p>In the future, I want to keep creating, learning new technologies, and collaborating on projects that benefit many people.</p>
+          </div>
+        </div>
+        <div>
+          <p class="mb-2 text-sm font-bold uppercase tracking-wider text-primary">What I Use</p>
+          <h3 class="text-2xl font-bold text-dark">Skills</h3>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">Tailwind CSS</span>
+            <span class="badge">React</span>
+            <span class="badge">Git</span>
+            <span class="badge">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Projects -->
+    <section id="projects" class="scroll-mt-20 bg-amber-100/60 py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto mb-10 max-w-2xl text-center sm:mb-12">
+          <p class="mb-2 text-sm font-bold uppercase tracking-wider text-primary">Featured Work</p>
+          <h2 class="text-2xl font-bold text-dark sm:text-4xl">My Projects</h2>
+          <p class="mt-4 text-sm text-gray-600 sm:text-base">A selection of projects that bring together web development, interface design, and information systems.</p>
+        </div>
+        <div class="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <article class="group flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative h-40 overflow-hidden bg-gradient-to-br from-dark via-primary to-secondary sm:h-48">
+              <img src="https://i.pinimg.com/1200x/99/e5/d8/99e5d8538863fe173224ceca339d44dd.jpg" alt="Student academic information system project" class="h-full w-full object-cover opacity-60" loading="lazy" decoding="async">
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-br from-dark/40 via-primary/25 to-secondary/35" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <h3 class="min-h-[3rem] text-lg font-bold text-dark transition duration-300 group-hover:text-primary sm:min-h-[3.5rem] sm:text-xl">Student Academic Information System</h3>
+              <p class="mt-3 text-justify [text-align-last:justify] leading-relaxed text-gray-600">A concept for organizing student academic information, such as course schedules and important academic updates, in one accessible interface. The responsive layout is designed for mobile devices and computers.</p>
+              <div class="mt-auto pt-5">
+                <button type="button" class="project-detail-button btn bg-primary px-4 py-2 text-sm text-white hover:-translate-y-1 hover:bg-secondary hover:text-dark hover:shadow-xl focus:ring-primary focus:ring-offset-white">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="group flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative h-40 overflow-hidden bg-gradient-to-br from-secondary via-primary to-dark sm:h-48">
+              <img src="https://i.pinimg.com/1200x/0a/48/98/0a48983b7cfce6a2eb3edfef517c7f0e.jpg" alt="Practical laboratory information system project" class="h-full w-full object-cover opacity-60" loading="lazy" decoding="async">
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-br from-dark/40 via-primary/25 to-secondary/35" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <h3 class="min-h-[3rem] text-lg font-bold text-dark transition duration-300 group-hover:text-primary sm:min-h-[3.5rem] sm:text-xl">Practical Laboratory Information System</h3>
+              <p class="mt-3 text-justify [text-align-last:justify] leading-relaxed text-gray-600">An information system concept for organizing practical schedules and laboratory details in one place. Its structured presentation helps students access relevant information more easily.</p>
+              <div class="mt-auto pt-5">
+                <button type="button" class="project-detail-button btn bg-primary px-4 py-2 text-sm text-white hover:-translate-y-1 hover:bg-secondary hover:text-dark hover:shadow-xl focus:ring-primary focus:ring-offset-white">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="group flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative h-40 overflow-hidden bg-gradient-to-br from-primary via-secondary to-dark sm:h-48">
+              <img src="https://i.pinimg.com/1200x/60/0f/65/600f65fd4ac585f653dc6b6f28b524cb.jpg" alt="Information system landing page project" class="h-full w-full scale-110 object-cover object-center opacity-60" loading="lazy" decoding="async">
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-br from-dark/40 via-primary/25 to-secondary/35" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <h3 class="min-h-[3rem] text-lg font-bold text-dark transition duration-300 group-hover:text-primary sm:min-h-[3.5rem] sm:text-xl">Information System Landing Page</h3>
+              <p class="mt-3 text-justify [text-align-last:justify] leading-relaxed text-gray-600">A responsive landing page concept for introducing an information system and guiding users to its key information. Built with Tailwind CSS, it combines clear content structure with engaging visual design.</p>
+              <div class="mt-auto pt-5">
+                <button type="button" class="project-detail-button btn bg-primary px-4 py-2 text-sm text-white hover:-translate-y-1 hover:bg-secondary hover:text-dark hover:shadow-xl focus:ring-primary focus:ring-offset-white">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details -->
+  <dialog id="project-dialog" class="w-[calc(100%-2rem)] max-w-2xl overflow-hidden rounded-2xl border-0 bg-white p-0 text-gray-800 shadow-2xl backdrop:bg-dark/70" aria-labelledby="project-dialog-title" aria-describedby="project-dialog-description">
+    <div class="relative">
+      <button id="project-dialog-close" type="button" class="absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3 py-1 text-2xl leading-none text-dark shadow transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-primary" aria-label="Close project details">&times;</button>
+      <div class="relative">
+        <img id="project-dialog-image" src="" alt="" class="h-52 w-full bg-amber-100 object-cover opacity-60 sm:h-72">
+        <span class="pointer-events-none absolute inset-0 bg-gradient-to-br from-dark/40 via-primary/25 to-secondary/35" aria-hidden="true"></span>
+      </div>
+      <div class="p-6 sm:p-8">
+        <p class="mb-2 text-sm font-bold uppercase tracking-wider text-primary">Project Details</p>
+        <h2 id="project-dialog-title" class="text-2xl font-bold text-dark sm:text-3xl"></h2>
+        <p id="project-dialog-description" class="mt-4 leading-relaxed text-gray-600"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Contact and Footer -->
+  <footer id="contact" class="scroll-mt-20 bg-dark text-gray-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Contact Information</h2>
+          <ul class="mt-4 space-y-3">
+            <li><a href="mailto:2500016082@webmail.uad.ac.id" class="transition duration-300 hover:text-accent">2500016082@webmail.uad.ac.id</a></li>
+            <li><a href="tel:+6288223279319" class="transition duration-300 hover:text-accent">088223279319</a></li>
+            <li>Yogyakarta, Indonesia</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Navigation</h2>
+          <ul class="mt-4 space-y-3">
+            <li><a href="#home" class="transition duration-300 hover:text-accent">Home</a></li>
+            <li><a href="#about" class="transition duration-300 hover:text-accent">About</a></li> 
+            <li><a href="#projects" class="transition duration-300 hover:text-accent">Projects</a></li>
+            <li><a href="#contact" class="transition duration-300 hover:text-accent">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Social Media</h2>
+          <ul class="mt-4 space-y-3">
+            <li><a href="https://github.com/delviaabella" class="social">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/" class="social">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/" class="social">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-white/10 pt-6 text-center text-sm text-gray-400 sm:mt-12">
+        <p>&copy; 2026 Delvia Thianica Bella. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+    const projectDialog = document.getElementById('project-dialog');
+    const projectDialogTitle = document.getElementById('project-dialog-title');
+    const projectDialogDescription = document.getElementById('project-dialog-description');
+    const projectDialogImage = document.getElementById('project-dialog-image');
+    const projectDialogClose = document.getElementById('project-dialog-close');
+
+    document.querySelectorAll('.project-detail-button').forEach(function (button) {
+      button.addEventListener('click', function () {
+        const project = button.closest('article');
+        const image = project.querySelector('img');
+
+        projectDialogTitle.textContent = project.querySelector('h3').textContent.trim();
+        projectDialogDescription.textContent = project.querySelector('p').textContent.trim();
+        projectDialogImage.src = image.src;
+        projectDialogImage.alt = image.alt;
+        projectDialog.showModal();
+      });
+    });
+
+    projectDialogClose.addEventListener('click', function () {
+      projectDialog.close();
+    });
+
+    projectDialog.addEventListener('click', function (event) {
+      if (event.target === projectDialog) {
+        projectDialog.close();
+      }
+    });
+
+    menuButton.addEventListener('click', function () {
+      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+      mobileMenu.classList.toggle('hidden');
+      menuButton.setAttribute('aria-expanded', String(!isExpanded));
+      menuButton.setAttribute('aria-label', isExpanded ? 'Open navigation menu' : 'Close navigation menu');
+    });
+
+    mobileMenuLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileMenu.classList.add('hidden');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open navigation menu');
+      });
+    });
+  </script>
+</body>
+</html>
